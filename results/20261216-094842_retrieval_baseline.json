@@ -1,0 +1,299 @@
+{
+  "label": "retrieval_baseline",
+  "k": 3,
+  "retrieval_only": true,
+  "summary": {
+    "simple": {
+      "hit": " 100%",
+      "recall": " 100%",
+      "rr": "  93%"
+    },
+    "paraphrase": {
+      "hit": "  50%",
+      "recall": "  50%",
+      "rr": "  50%"
+    },
+    "multi_hop": {
+      "hit": " 100%",
+      "recall": " 100%",
+      "rr": " 100%"
+    },
+    "math": {
+      "hit": " 100%",
+      "recall": "  75%",
+      "rr": "  50%"
+    },
+    "unanswerable": {
+      "hit": "  -  ",
+      "recall": "  -  ",
+      "rr": "  -  "
+    },
+    "ALL": {
+      "hit": "  88%",
+      "recall": "  85%",
+      "rr": "  79%"
+    }
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "category": "simple",
+      "question": "How much does the Plus plan cost?",
+      "retrieved": [
+        "shipping.md#2",
+        "plans.md#1",
+        "support.md#1"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 0.5
+    },
+    {
+      "id": "q02",
+      "category": "simple",
+      "question": "Which countries does Brewly ship to?",
+      "retrieved": [
+        "shipping.md#0",
+        "support.md#1",
+        "account.md#1"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q03",
+      "category": "simple",
+      "question": "On which days are orders shipped?",
+      "retrieved": [
+        "shipping.md#1",
+        "coffee.md#1",
+        "refunds.md#0"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q04",
+      "category": "simple",
+      "question": "How long can I pause my subscription?",
+      "retrieved": [
+        "account.md#0",
+        "account.md#3",
+        "support.md#1"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q05",
+      "category": "simple",
+      "question": "What are the support team's hours?",
+      "retrieved": [
+        "support.md#0",
+        "support.md#1",
+        "shipping.md#1"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q06",
+      "category": "simple",
+      "question": "Do you ship to the United Kingdom?",
+      "retrieved": [
+        "shipping.md#0",
+        "refunds.md#1",
+        "account.md#1"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q07",
+      "category": "simple",
+      "question": "Which roast is the decaf available in?",
+      "retrieved": [
+        "coffee.md#1",
+        "support.md#1",
+        "account.md#3"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q08",
+      "category": "paraphrase",
+      "question": "What's the cheapest subscription and what does it cost?",
+      "retrieved": [
+        "shipping.md#2",
+        "account.md#3",
+        "plans.md#2"
+      ],
+      "hit": false,
+      "recall": 0.0,
+      "rr": 0.0
+    },
+    {
+      "id": "q09",
+      "category": "paraphrase",
+      "question": "My bag came ripped open. What should I do?",
+      "retrieved": [
+        "refunds.md#1",
+        "coffee.md#3",
+        "coffee.md#2"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q10",
+      "category": "paraphrase",
+      "question": "How fresh are the beans when they arrive?",
+      "retrieved": [
+        "support.md#1",
+        "plans.md#0",
+        "shipping.md#1"
+      ],
+      "hit": false,
+      "recall": 0.0,
+      "rr": 0.0
+    },
+    {
+      "id": "q11",
+      "category": "paraphrase",
+      "question": "Is there a fee if I quit?",
+      "retrieved": [
+        "account.md#3",
+        "shipping.md#2",
+        "refunds.md#0"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q12",
+      "category": "multi_hop",
+      "question": "I'm on the Basic plan and get 2 deliveries a month. What do I pay per month including shipping?",
+      "retrieved": [
+        "plans.md#0",
+        "shipping.md#2",
+        "plans.md#1"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q13",
+      "category": "multi_hop",
+      "question": "Can an Office plan customer call support by phone, and when is support open?",
+      "retrieved": [
+        "support.md#1",
+        "support.md#0",
+        "plans.md#2"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q14",
+      "category": "multi_hop",
+      "question": "Which plan should a team of 10 people choose, and does it come with free shipping?",
+      "retrieved": [
+        "shipping.md#2",
+        "plans.md#2",
+        "coffee.md#1"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q15",
+      "category": "multi_hop",
+      "question": "Can I get decaf coffee ground for espresso?",
+      "retrieved": [
+        "coffee.md#2",
+        "coffee.md#1",
+        "refunds.md#0"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "q16",
+      "category": "math",
+      "question": "How much does the Plus plan cost for a full year with annual billing?",
+      "retrieved": [
+        "refunds.md#2",
+        "plans.md#3",
+        "shipping.md#2"
+      ],
+      "hit": true,
+      "recall": 0.5,
+      "rr": 0.5
+    },
+    {
+      "id": "q17",
+      "category": "math",
+      "question": "With annual billing, what does the Basic plan cost per year?",
+      "retrieved": [
+        "shipping.md#2",
+        "plans.md#3",
+        "plans.md#0"
+      ],
+      "hit": true,
+      "recall": 1.0,
+      "rr": 0.5
+    },
+    {
+      "id": "q18",
+      "category": "unanswerable",
+      "question": "Who is the CEO of Brewly?",
+      "retrieved": [
+        "support.md#1",
+        "shipping.md#0",
+        "plans.md#2"
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": "q19",
+      "category": "unanswerable",
+      "question": "Do you sell tea subscriptions?",
+      "retrieved": [
+        "refunds.md#1",
+        "refunds.md#2",
+        "refunds.md#0"
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": "q20",
+      "category": "unanswerable",
+      "question": "Is there a student discount?",
+      "retrieved": [
+        "account.md#3",
+        "plans.md#3",
+        "refunds.md#0"
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    }
+  ]
+}
